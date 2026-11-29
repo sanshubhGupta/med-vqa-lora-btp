@@ -1,0 +1,21 @@
+i,img_name,question,gt,pred,answer_type,content_type,exact,recall
+0,xmlab102/source.jpg,What modality is used to take this image?,CT,CT,OPEN,Modality,1.0,1.0
+1,xmlab102/source.jpg,Which part of the body does this image belong to?,Chest,Abdomen,OPEN,Position,0.0,0.0
+2,xmlab102/source.jpg,What is the main organ in the image?,"Lung, Spinal Cord",Liver,OPEN,Organ,0.0,0.0
+3,xmlab102/source.jpg,What is the largest organ in the picture?,Lung,Lungs,OPEN,Size,1.0,1.0
+4,xmlab102/source.jpg,Does the picture contain liver?,No,No,CLOSED,Organ,1.0,1.0
+5,xmlab102/source.jpg,Does the picture contain lung?,Yes,Yes,CLOSED,Organ,1.0,1.0
+6,xmlab102/source.jpg,Does the picture contain heart?,No,No,CLOSED,Organ,1.0,1.0
+7,xmlab102/source.jpg,What diseases are included in the picture?,Lung Cancer,Liver disease,OPEN,Abnormality,0.0,0.0
+8,xmlab102/source.jpg,Is the lung healthy?,No,"No, it is not healthy.",CLOSED,Abnormality,0.0,1.0
+9,xmlab102/source.jpg,Where is/are the abnormality located?,"Left Lung, Right",Left Lung,OPEN,Position,0.0,0.6666666666666666
+10,xmlab102/source.jpg,"Which is the biggest in this image,lung,liver or heart?",Lung,Heart,CLOSED,Size,0.0,0.0
+11,xmlab103/source.jpg,What modality is used to take this image?,CT,X-ray,OPEN,Modality,0.0,0.0
+12,xmlab103/source.jpg,Which part of the body does this image belong to?,Chest,chest,OPEN,Position,1.0,1.0
+13,xmlab103/source.jpg,What is the main organ in the image?,Lung,Liver,OPEN,Organ,0.0,0.0
+14,xmlab103/source.jpg,What is the largest organ in the picture?,Lung,Lung,OPEN,Size,1.0,1.0
+15,xmlab103/source.jpg,Does the picture contain liver?,No,No,CLOSED,Organ,1.0,1.0
+16,xmlab103/source.jpg,Does the picture contain lung?,Yes,Yes,CLOSED,Organ,1.0,1.0
+17,xmlab103/source.jpg,What diseases are included in the picture?,Lung Cancer,Multiple Sclerosis,OPEN,Abnormality,0.0,0.0
+18,xmlab103/source.jpg,Is the lung healthy?,No,Yes,CLOSED,Abnormality,0.0,0.0
+19,xmlab103/source.jpg,Where is/are the abnormality located?,"Left Lung, Right",Left Lung,OPEN,Position,0.0,0.6666666666666666

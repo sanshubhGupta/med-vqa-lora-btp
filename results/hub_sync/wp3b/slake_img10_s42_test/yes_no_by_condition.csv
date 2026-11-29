@@ -1,0 +1,9 @@
+model,condition,n_yesno,truth_yes,acc_firstword,says_yes,acc_when_yes,acc_when_no,plain_yes_no
+base,real,7,0.286,0.7143,0.286,0.5,0.8,1.0
+base,shuffled,7,0.286,0.8571,0.429,1.0,0.8,0.857
+base,blank,7,0.286,0.4286,0.286,0.0,0.6,0.714
+base,noimage,7,0.286,0.2857,1.0,1.0,0.0,0.0
+lora,real,7,0.286,0.5714,0.429,0.5,0.6,1.0
+lora,shuffled,7,0.286,0.8571,0.429,1.0,0.8,1.0
+lora,blank,7,0.286,0.4286,0.286,0.0,0.6,1.0
+lora,noimage,7,0.286,0.7143,0.571,1.0,0.6,1.0

@@ -1,0 +1,21 @@
+i,img_name,question,gt,pred,answer_type,content_type,exact,recall
+0,xmlab102/source.jpg,What modality is used to take this image?,CT,Gray Scale,OPEN,Modality,0.0,0.0
+1,xmlab102/source.jpg,Which part of the body does this image belong to?,Chest,Ear,OPEN,Position,0.0,0.0
+2,xmlab102/source.jpg,What is the main organ in the image?,"Lung, Spinal Cord",Liver,OPEN,Organ,0.0,0.0
+3,xmlab102/source.jpg,What is the largest organ in the picture?,Lung,Skin,OPEN,Size,0.0,0.0
+4,xmlab102/source.jpg,Does the picture contain liver?,No,No,CLOSED,Organ,1.0,1.0
+5,xmlab102/source.jpg,Does the picture contain lung?,Yes,No,CLOSED,Organ,0.0,0.0
+6,xmlab102/source.jpg,Does the picture contain heart?,No,No,CLOSED,Organ,1.0,1.0
+7,xmlab102/source.jpg,What diseases are included in the picture?,Lung Cancer,Cancer,OPEN,Abnormality,0.0,0.5
+8,xmlab102/source.jpg,Is the lung healthy?,No,Yes,CLOSED,Abnormality,0.0,0.0
+9,xmlab102/source.jpg,Where is/are the abnormality located?,"Left Lung, Right",Cervix,OPEN,Position,0.0,0.0
+10,xmlab102/source.jpg,"Which is the biggest in this image,lung,liver or heart?",Lung,Liver,CLOSED,Size,0.0,0.0
+11,xmlab103/source.jpg,What modality is used to take this image?,CT,Gray Scale,OPEN,Modality,0.0,0.0
+12,xmlab103/source.jpg,Which part of the body does this image belong to?,Chest,Ear,OPEN,Position,0.0,0.0
+13,xmlab103/source.jpg,What is the main organ in the image?,Lung,Liver,OPEN,Organ,0.0,0.0
+14,xmlab103/source.jpg,What is the largest organ in the picture?,Lung,Skin,OPEN,Size,0.0,0.0
+15,xmlab103/source.jpg,Does the picture contain liver?,No,No,CLOSED,Organ,1.0,1.0
+16,xmlab103/source.jpg,Does the picture contain lung?,Yes,No,CLOSED,Organ,0.0,0.0
+17,xmlab103/source.jpg,What diseases are included in the picture?,Lung Cancer,Cancer,OPEN,Abnormality,0.0,0.5
+18,xmlab103/source.jpg,Is the lung healthy?,No,Yes,CLOSED,Abnormality,0.0,0.0
+19,xmlab103/source.jpg,Where is/are the abnormality located?,"Left Lung, Right",Cervix,OPEN,Position,0.0,0.0
